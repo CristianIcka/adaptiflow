@@ -1,0 +1,1 @@
+export { QuickSuggestions } from './QuickSuggestions';

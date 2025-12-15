@@ -1,0 +1,1 @@
+export { VictoryNotification } from './VictoryNotification';
